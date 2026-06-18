@@ -1,0 +1,1 @@
+# SC---Sistema-de-gest-o-de-comercio.
